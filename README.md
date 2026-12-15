@@ -1,3 +1,9 @@
+## Diagnose a blank scene
+
+The page declares separate `mainCanvas` and `arrowCanvas` surfaces. The scene module imports Three.js and its helpers from a CDN, so a blank canvas can also be a blocked network request. When debugging, check the browser console and network panel before changing the scene geometry.
+
+**Source to inspect:** [`index.html`](index.html), [`main.css`](main.css), [`script.js`](script.js).
+
 # 3D Halloween Pumpkin
 This project is a 3D modeling and animation project focused on creating a Halloween-themed pumpkin. The pumpkin is designed to be used in various applications such as games, animations, or virtual reality experiences. 
 
