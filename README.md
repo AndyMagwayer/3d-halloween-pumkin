@@ -41,3 +41,7 @@ This project is licensed under the [insert license name]. See the [LICENSE](LICE
 - [Name of any individuals or resources you want to acknowledge]
 
 Feel free to update and modify this template to fit your project's specific needs. Best of luck with your 3D Halloween Pumpkin project!
+
+## Keep the two canvas targets when embedding
+
+[`index.html`](index.html) supplies two separate rendering targets, `#mainCanvas` and `#arrowCanvas`, before loading the module. If embedding only the scene, preserve those IDs until the renderer code is adjusted too. Check layout and layering in [`main.css`](main.css) rather than combining them into a single canvas.
