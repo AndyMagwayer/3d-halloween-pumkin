@@ -41,3 +41,7 @@ This project is licensed under the [insert license name]. See the [LICENSE](LICE
 - [Name of any individuals or resources you want to acknowledge]
 
 Feel free to update and modify this template to fit your project's specific needs. Best of luck with your 3D Halloween Pumpkin project!
+
+## Troubleshoot canvas stacking separately
+
+[main.css](main.css) controls the two canvases by ID and supplies a higher stacking order for the arrow layer. When bringing the effect into another layout, inspect the position and stacking of the arrow overlay separately from the main canvas before changing the renderer.
