@@ -41,3 +41,7 @@ This project is licensed under the [insert license name]. See the [LICENSE](LICE
 - [Name of any individuals or resources you want to acknowledge]
 
 Feel free to update and modify this template to fit your project's specific needs. Best of luck with your 3D Halloween Pumpkin project!
+
+## Color grading is applied after scene rendering
+
+The page's [stylesheet](main.css) sets two radial gradients on `body` and applies `filter: contrast(3)` to the whole body. This affects its rendered contents, including the canvases, not just the background. If pumpkin colors look crushed or over-saturated, temporarily disable that rule in DevTools to isolate the CSS post-processing from the Three.js materials. Compare the same camera angle with and without the filter before tuning the scene's lights or colors. No live rendering test has been performed.
