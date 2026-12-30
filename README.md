@@ -41,3 +41,7 @@ This project is licensed under the [insert license name]. See the [LICENSE](LICE
 - [Name of any individuals or resources you want to acknowledge]
 
 Feel free to update and modify this template to fit your project's specific needs. Best of luck with your 3D Halloween Pumpkin project!
+
+## Convert pointer coordinates relative to the canvas
+
+The raycaster in [script.js](script.js) normalizes `clientX` and `clientY` directly by `canvas.clientWidth` and `canvas.clientHeight`. That assumes the canvas starts at the viewport origin. If you embed the scene beneath a header or inside a padded panel, subtract the canvas bounding rectangle's left and top from the pointer position before normalizing. Test the same highlighted surface in the full-window and embedded layouts.
