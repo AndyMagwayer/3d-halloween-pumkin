@@ -41,3 +41,7 @@ This project is licensed under the [insert license name]. See the [LICENSE](LICE
 - [Name of any individuals or resources you want to acknowledge]
 
 Feel free to update and modify this template to fit your project's specific needs. Best of luck with your 3D Halloween Pumpkin project!
+
+## Rendering is scheduled on demand
+
+[script.js](script.js) uses `requestRender()` to set `renderRequested` and enqueue a frame only when one is not already pending. `render()` clears that flag before updating controls and rendering both cameras. GUI changes, control changes and canvas resize request new frames. If adding an animated model after the fact, provide a deliberate animation schedule; do not assume a continuous render loop already runs.
