@@ -41,3 +41,7 @@ This project is licensed under the [insert license name]. See the [LICENSE](LICE
 - [Name of any individuals or resources you want to acknowledge]
 
 Feel free to update and modify this template to fit your project's specific needs. Best of luck with your 3D Halloween Pumpkin project!
+
+## Switch between camera projections without sharing unwanted input
+
+[script.js](script.js) creates two OrbitControls instances, one for `persCamera` and one for `orthCamera`, both attached to `renderer.domElement`. `cameraChange()` selects which camera is rendered, but does not explicitly disable the inactive controls. If the projections should retain independent viewpoints, enable only the active controls when switching and test that rotating one projection does not alter the other.
