@@ -41,3 +41,7 @@ This project is licensed under the [insert license name]. See the [LICENSE](LICE
 - [Name of any individuals or resources you want to acknowledge]
 
 Feel free to update and modify this template to fit your project's specific needs. Best of luck with your 3D Halloween Pumpkin project!
+
+## Match both canvas resolutions to their displayed size
+
+In [script.js](script.js), `arrowRenderer.setSize()` and the arrow camera aspect are set once during initialization. The main resize handler updates the main renderer, its projection matrices and wireframe material resolution only. If adapting the overlay for responsive sizes or moving the demo between displays with different device pixel ratios, include the arrow renderer and its camera in the resize path. Compare the axis overlay and pumpkin at the same camera angle before and after changing viewport width or browser zoom; inspect both backing canvas dimensions rather than changing geometry to compensate.
